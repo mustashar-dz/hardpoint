@@ -1,0 +1,14 @@
+{
+  "name": "hardpoint",
+  "version": "1.0.0",
+  "description": "Defensive cybersecurity skills and command line tools for websites and web apps",
+  "type": "module",
+  "bin": { "hardpoint": "cli/hardpoint.mjs" },
+  "files": ["cli", "skills", "lab"],
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=20" },
+  "keywords": ["cybersecurity", "security", "security-audit", "web-security", "secret-scanning", "access-control", "idor", "malware-detection", "wordpress-security", "incident-response", "backup", "claude", "agent-skills"],
+  "repository": "github:mustashar-dz/hardpoint",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
