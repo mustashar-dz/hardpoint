@@ -1,0 +1,6 @@
+{
+  "name": "mustashar-security",
+  "description": "Security tools from Mustashar",
+  "owner": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "plugins": [{ "name": "hardpoint", "source": "./", "description": "Five defensive cybersecurity skills for websites and web apps" }]
+}

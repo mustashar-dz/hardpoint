@@ -1,0 +1,9 @@
+{
+  "name": "hardpoint",
+  "version": "1.0.0",
+  "description": "Defensive cybersecurity skills: website security audit, access control testing, leaked secrets, hacked website recovery and backup restore tests",
+  "author": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "homepage": "https://github.com/mustashar-dz/hardpoint",
+  "license": "MIT",
+  "keywords": ["cybersecurity", "security", "appsec", "web-security", "secret-scanning", "malware", "incident-response", "backup"]
+}
