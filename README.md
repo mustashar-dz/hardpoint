@@ -4,6 +4,8 @@
 
 Five defensive cybersecurity skills for Claude Code and other AI coding agents. They check a website or web app, prove what is wrong, help you fix it, and check again.
 
+![Ten requests reach a wall: five pass through gaps, then the gaps are closed and none pass](preview.webp)
+
 *Hardpoint: a position made strong enough to hold.*
 
 | Skill | The question it answers | Covers |
