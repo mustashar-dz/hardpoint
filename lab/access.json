@@ -1,0 +1,18 @@
+{
+  "baseUrl": "http://localhost:4010",
+  "users": {
+    "alice": { "headers": { "Cookie": "session=alice-test-session" } },
+    "bob": { "headers": { "Cookie": "session=bob-test-session" } },
+    "admin": { "headers": { "Cookie": "session=admin-test-session" } }
+  },
+  "checks": [
+    { "name": "Read an order", "owner": "alice", "path": "/api/orders/101", "marker": "ALICE-ORDER-7F3A", "allow": ["admin"] },
+    { "name": "List orders", "owner": "alice", "path": "/api/orders", "marker": "ALICE-ORDER-7F3A", "list": true },
+    { "name": "Open an invoice", "owner": "alice", "path": "/invoices/101.html", "marker": "ALICE-INVOICE-51E0" },
+    {
+      "name": "Change an order", "owner": "bob", "method": "PATCH", "path": "/api/orders/202",
+      "body": { "note": "changed by someone else" }, "allow": ["admin"],
+      "verify": { "path": "/api/orders/202", "marker": "BOB-ORDER-9C1D" }
+    }
+  ]
+}
